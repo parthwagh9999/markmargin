@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>MarkMargin</title><link rel="stylesheet" href="sidepanel.css"></head>
+<body>
+  <div class="app sidepanel">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+        <div><h1>MarkMargin</h1><span class="sub">Persistent Web Highlights</span></div>
+      </div>
+      <div class="row">
+        <button class="btn" id="copyBtn">Copy MD</button>
+        <button class="btn btn-primary" id="exportBtn">Export MD</button>
+      </div>
+    </header>
+
+    <div class="segmented" role="tablist" aria-label="Highlight scope">
+      <button class="seg-btn active" id="scopeAllBtn" type="button">All Pages</button>
+      <button class="seg-btn" id="scopeThisBtn" type="button">This Page</button>
+    </div>
+
+    <input class="input" id="searchInp" placeholder="Search highlights, notes, or page titles...">
+
+    <div class="row-wrap" style="justify-content:space-between;align-items:center;">
+      <span class="pill muted tabular" id="statsPill">0 highlights</span>
+      <div class="row" style="gap:6px;">
+        <button class="btn" id="undoBtn" hidden>Undo Delete</button>
+        <button class="btn" id="clearPageBtn">Clear Page</button>
+        <button class="btn" id="clearAllBtn">Clear All</button>
+      </div>
+    </div>
+
+    <div class="card row" id="confirmBar" hidden style="border-color:#FCA5A5;background:rgba(254,226,226,0.35);">
+      <span id="confirmMsg" style="font-size:12px;font-weight:600;">Confirm clear?</span>
+      <div class="row" style="gap:6px;">
+        <button class="btn" id="confirmCancelBtn">Cancel</button>
+        <button class="btn btn-primary" id="confirmOkBtn" style="background:#DC2626;border-color:#DC2626;">Confirm</button>
+      </div>
+    </div>
+
+    <div class="col" id="hlFeed"></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

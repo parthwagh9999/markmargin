@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "MarkMargin \u2014 Web Highlighter & Margin Notes",
+  "version": "1.0.0",
+  "description": "Highlight text on any webpage in pastel ink, add margin notes, and export cleanly to Markdown.",
+  "permissions": [
+    "storage",
+    "sidePanel",
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open MarkMargin Library"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content/highlighter.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
