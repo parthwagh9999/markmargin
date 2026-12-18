@@ -6,6 +6,16 @@
 
 ![MarkMargin Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Floating Ink Bar | 2. Persistent Page Highlight |
+| :---: | :---: |
+| ![1. Floating Ink Bar](docs/01-overview.png)<br>_Shadow DOM color highlighter bar appears cleanly over selected text._ | ![2. Persistent Page Highlight](docs/02-action.png)<br>_Highlights stay anchored across page reloads via DOM offsets._ |
+
+| 3. Side Panel Margin Feed | 4. Search & Export View |
+| :---: | :---: |
+| ![3. Side Panel Margin Feed](docs/03-controls.png)<br>_Lists highlights across pages with color tags and Copy/Markdown export._ | ![4. Search & Export View](docs/04-result.png)<br>_Filter highlights dynamically or delete individual notes._ |
+
 ## Overview
 Highlight text on any webpage in pastel ink, add margin notes, and export cleanly to Markdown. Built using `Chrome Side Panel, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -58,6 +68,10 @@ content/
   highlighter.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
